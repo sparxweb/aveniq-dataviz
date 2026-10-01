@@ -1,0 +1,291 @@
+/* Creative High-Performance Data Loader (Strict Root UI Theme Match) */
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 1.5rem;
+  width: 100%;
+  position: relative;
+  box-sizing: border-box;
+  background: transparent;
+}
+
+.fullScreen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 9999;
+  /* Maintains exact root theme background without altering UI colors */
+  background: var(--bg-primary, #ffffff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.loaderCard {
+  /* Clean light theme card matching Aveniq root design system */
+  background: var(--bg-surface, #ffffff);
+  border: 1px solid var(--border-light, #e5e7eb);
+  border-radius: 24px;
+  padding: 2.75rem 3rem;
+  box-shadow: 0 20px 45px -10px rgba(79, 70, 229, 0.12), 0 4px 16px -2px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 480px;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  animation: cardPopIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Subtle top gradient accent on card */
+.loaderCard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #4f46e5 0%, #ec4899 35%, #06b6d4 70%, #10b981 100%);
+  animation: shimmerBorder 3s ease-in-out infinite alternate;
+}
+
+/* Creative Morphing Halo Orbs */
+.creativeOrbStage {
+  position: relative;
+  width: 120px;
+  height: 120px;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fluidOrb1 {
+  position: absolute;
+  width: 70px;
+  height: 70px;
+  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+  background: radial-gradient(circle, rgba(79, 70, 229, 0.35) 0%, rgba(124, 58, 237, 0.15) 70%, transparent 100%);
+  filter: blur(10px);
+  animation: morphOrb1 6s ease-in-out infinite alternate;
+}
+
+.fluidOrb2 {
+  position: absolute;
+  width: 65px;
+  height: 65px;
+  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  background: radial-gradient(circle, rgba(236, 72, 153, 0.3) 0%, rgba(244, 63, 94, 0.12) 70%, transparent 100%);
+  filter: blur(12px);
+  animation: morphOrb2 5s ease-in-out infinite alternate;
+}
+
+.fluidOrb3 {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border-radius: 50% 50% 40% 60% / 40% 60% 50% 50%;
+  background: radial-gradient(circle, rgba(6, 182, 212, 0.35) 0%, rgba(56, 189, 248, 0.1) 70%, transparent 100%);
+  filter: blur(10px);
+  animation: morphOrb3 7s ease-in-out infinite alternate;
+}
+
+/* Geometric Rotating Rings */
+.outerOrbit {
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(79, 70, 229, 0.35);
+  animation: spinClockwise 12s linear infinite;
+}
+
+.outerParticle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4f46e5;
+  box-shadow: 0 0 8px #4f46e5;
+  top: -4px;
+  left: calc(50% - 4px);
+}
+
+.innerOrbit {
+  position: absolute;
+  inset: 6px;
+  border-radius: 50%;
+  border: 2px solid transparent;
+  border-top-color: #ec4899;
+  border-right-color: #06b6d4;
+  animation: spinCounter 4s cubic-bezier(0.5, 0, 0.5, 1) infinite;
+}
+
+/* Center Emblem Tile */
+.centerEmblem {
+  position: relative;
+  z-index: 10;
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 50%, #ec4899 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  box-shadow: 0 8px 24px -4px rgba(79, 70, 229, 0.45);
+  animation: floatEmblem 3s ease-in-out infinite alternate;
+}
+
+/* Artistic Equalizer Rhythm Bars */
+.creativeEqualizer {
+  display: flex;
+  align-items: flex-end;
+  gap: 5px;
+  height: 26px;
+  margin-bottom: 1.25rem;
+}
+
+.equalizerBar {
+  width: 4px;
+  border-radius: 4px;
+  animation: soundwave 1.2s ease-in-out infinite;
+}
+
+.equalizerBar:nth-child(1) { height: 14px; background: #4f46e5; animation-delay: 0.1s; }
+.equalizerBar:nth-child(2) { height: 22px; background: #6366f1; animation-delay: 0.3s; }
+.equalizerBar:nth-child(3) { height: 18px; background: #8b5cf6; animation-delay: 0.15s; }
+.equalizerBar:nth-child(4) { height: 26px; background: #ec4899; animation-delay: 0.4s; }
+.equalizerBar:nth-child(5) { height: 20px; background: #f43f5e; animation-delay: 0.25s; }
+.equalizerBar:nth-child(6) { height: 24px; background: #f59e0b; animation-delay: 0.35s; }
+.equalizerBar:nth-child(7) { height: 16px; background: #10b981; animation-delay: 0.1s; }
+.equalizerBar:nth-child(8) { height: 22px; background: #06b6d4; animation-delay: 0.45s; }
+.equalizerBar:nth-child(9) { height: 14px; background: #3b82f6; animation-delay: 0.2s; }
+
+/* Typography matching root system */
+.title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary, #111827);
+  letter-spacing: -0.025em;
+  margin: 0 0 0.5rem 0;
+  text-align: center;
+}
+
+.subtitle {
+  font-size: 0.875rem;
+  color: var(--text-secondary, #4b5563);
+  margin: 0 0 1.25rem 0;
+  text-align: center;
+  min-height: 22px;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+/* Elegant Light Theme Shimmer Progress */
+.progressTrack {
+  width: 100%;
+  height: 6px;
+  background: var(--bg-secondary, #f3f4f6);
+  border-radius: 9999px;
+  overflow: hidden;
+  position: relative;
+  margin-bottom: 1.25rem;
+  border: 1px solid var(--border-light, #e5e7eb);
+}
+
+.progressBar {
+  height: 100%;
+  width: 45%;
+  background: linear-gradient(90deg, #4f46e5 0%, #ec4899 50%, #06b6d4 100%);
+  border-radius: 9999px;
+  position: absolute;
+  animation: creativeProgress 1.9s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}
+
+/* Creativity Live Badge */
+.creativePill {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--accent-primary, #4f46e5);
+  background: rgba(79, 70, 229, 0.08);
+  border: 1px solid rgba(79, 70, 229, 0.2);
+  padding: 5px 14px;
+  border-radius: 9999px;
+  letter-spacing: 0.02em;
+}
+
+.pulseDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 8px rgba(16, 185, 129, 0.6);
+  animation: pulseLight 1.6s ease-in-out infinite;
+}
+
+/* Fluid Morphing & Motion Keyframes */
+@keyframes morphOrb1 {
+  0% { transform: translate(0px, 0px) scale(1); border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+  100% { transform: translate(12px, -8px) scale(1.15); border-radius: 60% 40% 30% 70% / 50% 60% 40% 50%; }
+}
+
+@keyframes morphOrb2 {
+  0% { transform: translate(0px, 0px) scale(1); border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+  100% { transform: translate(-10px, 10px) scale(1.2); border-radius: 30% 70% 60% 40% / 50% 40% 60% 50%; }
+}
+
+@keyframes morphOrb3 {
+  0% { transform: translate(0px, 0px) scale(1); border-radius: 50% 50% 40% 60% / 40% 60% 50% 50%; }
+  100% { transform: translate(8px, 12px) scale(1.1); border-radius: 70% 30% 50% 50% / 60% 40% 60% 40%; }
+}
+
+@keyframes spinClockwise {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes spinCounter {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(-360deg); }
+}
+
+@keyframes floatEmblem {
+  0% { transform: translateY(0px) rotate(0deg); }
+  100% { transform: translateY(-5px) rotate(3deg); }
+}
+
+@keyframes soundwave {
+  0%, 100% { transform: scaleY(0.35); }
+  50% { transform: scaleY(1); }
+}
+
+@keyframes creativeProgress {
+  0% { left: -45%; width: 45%; }
+  50% { left: 25%; width: 55%; }
+  100% { left: 100%; width: 40%; }
+}
+
+@keyframes pulseLight {
+  0%, 100% { opacity: 0.5; transform: scale(0.85); }
+  50% { opacity: 1; transform: scale(1.2); }
+}
+
+@keyframes cardPopIn {
+  from { opacity: 0; transform: scale(0.96) translateY(12px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes shimmerBorder {
+  0% { filter: hue-rotate(0deg); }
+  100% { filter: hue-rotate(45deg); }
+}

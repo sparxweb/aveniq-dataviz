@@ -1,0 +1,16 @@
+{
+  "specVersion": "1.0",
+  "entries": [
+    {
+      "identifier": "urn:air:aveniq:analytics:dataviz-platform",
+      "displayName": "Aveniq DataViz Platform",
+      "type": "application/ai-catalog+json",
+      "url": "https://amz8z8u9.insforge.site/api",
+      "representativeQueries": [
+        "visualize dataset",
+        "statistical data intelligence",
+        "interactive business intelligence charts"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+# ============================================================
+# Aveniq DataViz — Professional .gitignore
+# Covers: Python/FastAPI backend + React/Vite/TypeScript frontend
+# ============================================================
+
+# ─────────────────────────────────────────
+# CREDENTIALS & SECRETS — NEVER COMMIT
+# ─────────────────────────────────────────
+.env
+.env.*
+backend/.env
+backend/.env.*
+
+# Keep only public example templates
+!.env.example
+!backend/.env.example
+
+# ─────────────────────────────────────────
+# NODE / FRONTEND
+# ─────────────────────────────────────────
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Build artifacts
+.cache/
+
+# ─────────────────────────────────────────
+# PYTHON / BACKEND
+# ─────────────────────────────────────────
+# Virtual environment
+backend/venv/
+venv/
+.venv/
+env/
+.env_dir/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.pyc
+
+# Python test/coverage caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# ─────────────────────────────────────────
+# DATABASE — LOCAL & USER DATA
+# ─────────────────────────────────────────
+# SQLite local dev databases (contain real user data in dev)
+backend/aveniq_dev.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Database dumps / backups (may contain user PII)
+*.sql.gz
+*.dump
+*.bak
+
+# ─────────────────────────────────────────
+# USER UPLOADS — NEVER COMMIT USER DATA
+# ─────────────────────────────────────────
+backend/uploads/
+uploads/
+
+# ─────────────────────────────────────────
+# BACKUPS — CONTAIN USER DATA
+# ─────────────────────────────────────────
+backend/backups/
+backups/
+*.json.gz
+*.backup
+
+# ─────────────────────────────────────────
+# LOGS
+# ─────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+uvicorn.log
+app.log
+
+# ─────────────────────────────────────────
+# GENERATED LIGHTHOUSE REPORTS — LARGE & LOCAL ONLY
+# ─────────────────────────────────────────
+lighthouse-*.json
+lighthouse*.json
+
+# ─────────────────────────────────────────
+# IDE & EDITOR METADATA
+# ─────────────────────────────────────────
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.sw?
+*.DS_Store
+Thumbs.db
+
+# Pyright / Pylance / Clangd
+pyrightconfig.json
+.clangd
+
+# ─────────────────────────────────────────
+# AI AGENT & TOOL DIRECTORIES
+# ─────────────────────────────────────────
+.insforge/
+.agent/
+.agents/
+.augment/
+.claude/
+.cline/
+.github/copilot*
+.kilocode/
+.qoder/
+.qwen/
+.roo/
+.trae/
+.windsurf/
+AGENTS.md
+
+# ─────────────────────────────────────────
+# MISCELLANEOUS GENERATED FILES
+# ─────────────────────────────────────────
+*.tmp
+*.temp
+*.local.json

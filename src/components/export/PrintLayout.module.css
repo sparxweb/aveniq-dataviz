@@ -1,0 +1,106 @@
+/* This component is hidden by default and only visible during printing */
+.printContainer {
+  display: none;
+}
+
+@media print {
+  /* Hide the rest of the application */
+  :global(#root > div:not(.printContainer)) {
+    display: none !important;
+  }
+
+  .printContainer {
+    display: block;
+    width: 210mm; /* A4 width */
+    background: white;
+    color: black;
+    font-family: sans-serif;
+  }
+
+  .header {
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .header h1 {
+    font-size: 24pt;
+    margin: 0 0 10pt 0;
+  }
+
+  .meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 10pt;
+    color: #666;
+  }
+
+  .section {
+    margin-bottom: 2rem;
+    page-break-inside: avoid;
+  }
+
+  .section h2 {
+    font-size: 16pt;
+    margin-bottom: 1rem;
+  }
+
+  .statsGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+
+  .statCard {
+    border: 1px solid #ddd;
+    padding: 1rem;
+    text-align: center;
+  }
+
+  .label {
+    display: block;
+    font-size: 10pt;
+    color: #666;
+  }
+
+  .value {
+    display: block;
+    font-size: 18pt;
+    font-weight: bold;
+    margin-top: 0.5rem;
+  }
+
+  .printTable {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 10pt;
+  }
+
+  .printTable th, .printTable td {
+    border: 1px solid #ddd;
+    padding: 6pt;
+    text-align: left;
+  }
+
+  .printTable th {
+    background-color: #f5f5f5;
+    font-weight: bold;
+  }
+
+  .footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    font-size: 9pt;
+    color: #999;
+    border-top: 1px solid #ccc;
+    padding-top: 10pt;
+    page-break-after: always;
+  }
+
+  @page {
+    size: A4;
+    margin: 15mm;
+  }
+}

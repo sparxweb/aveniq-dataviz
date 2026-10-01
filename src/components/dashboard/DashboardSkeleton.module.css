@@ -1,0 +1,256 @@
+/* =====================================================
+   DASHBOARD SKELETON SHELL & CONTENT STYLES
+   ===================================================== */
+
+@keyframes skeletonShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.shimmerBox {
+  background: linear-gradient(
+    90deg,
+    rgba(229, 231, 235, 0.5) 25%,
+    rgba(243, 244, 246, 0.9) 37%,
+    rgba(229, 231, 235, 0.5) 63%
+  );
+  background-size: 400% 100%;
+  animation: skeletonShimmer 1.4s ease infinite;
+  border-radius: var(--radius-md, 8px);
+}
+
+.shell {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+/* ── Sidebar Skeleton ── */
+.sidebar {
+  width: var(--sidebar-width, 240px);
+  background-color: var(--bg-secondary);
+  border-right: 1px solid var(--border-light);
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.sidebarHeader {
+  height: var(--nav-height, 60px);
+  padding: 0 1.125rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.sidebarLogo {
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+}
+
+.sidebarBrand {
+  width: 110px;
+  height: 16px;
+  border-radius: 4px;
+}
+
+.sidebarNav {
+  padding: 1.25rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  flex: 1;
+}
+
+.sidebarItem {
+  height: 38px;
+  width: 100%;
+  border-radius: var(--radius-md, 8px);
+}
+
+.sidebarFooter {
+  padding: 1rem 0.75rem;
+  border-top: 1px solid var(--border-light);
+}
+
+/* ── Main Area Skeleton ── */
+.mainArea {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.topNav {
+  height: var(--nav-height, 60px);
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border-light);
+  background-color: var(--bg-secondary);
+  flex-shrink: 0;
+}
+
+.topNavLeft {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.workspaceSelectSkeleton {
+  width: 160px;
+  height: 34px;
+  border-radius: var(--radius-md, 8px);
+}
+
+.topNavRight {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.searchBarSkeleton {
+  width: 220px;
+  height: 34px;
+  border-radius: var(--radius-md, 8px);
+}
+
+.avatarSkeleton {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+}
+
+/* ── Content Skeleton ── */
+.contentArea {
+  flex: 1;
+  overflow-y: auto;
+  padding: 2rem;
+  max-width: 1400px;
+  width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.welcomeBanner {
+  background: linear-gradient(135deg, rgba(79, 70, 229, 0.85) 0%, rgba(124, 58, 237, 0.85) 100%);
+  border-radius: var(--radius-xl, 16px);
+  padding: 2rem;
+  margin-bottom: 1.5rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.bannerTitle {
+  width: 280px;
+  height: 28px;
+  background: rgba(255, 255, 255, 0.4);
+  margin-bottom: 0.75rem;
+  border-radius: 6px;
+}
+
+.bannerSubtitle {
+  width: 420px;
+  max-width: 100%;
+  height: 16px;
+  background: rgba(255, 255, 255, 0.25);
+  margin-bottom: 1.5rem;
+  border-radius: 4px;
+}
+
+.bannerStats {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.statPill {
+  width: 120px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.18);
+  border-radius: 20px;
+}
+
+/* ── Quick Actions Grid ── */
+.quickActionsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.actionCardSkeleton {
+  height: 72px;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg, 12px);
+  background: var(--bg-secondary);
+}
+
+/* ── Widgets Grid ── */
+.widgetGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 1.5rem;
+}
+
+.widgetCardSkeleton {
+  min-height: 280px;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg, 12px);
+  background: var(--bg-secondary);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.widgetHeaderSkeleton {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 24px;
+}
+
+.widgetHeaderTitle {
+  width: 140px;
+  height: 18px;
+}
+
+.widgetHeaderIcon {
+  width: 24px;
+  height: 24px;
+  border-radius: 4px;
+}
+
+.widgetBodySkeleton {
+  flex: 1;
+  border-radius: var(--radius-md, 8px);
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+  .contentArea {
+    padding: 1.25rem;
+  }
+  .searchBarSkeleton {
+    display: none;
+  }
+  .widgetGrid {
+    grid-template-columns: 1fr;
+  }
+}

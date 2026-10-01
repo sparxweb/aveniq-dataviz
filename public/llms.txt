@@ -1,0 +1,20 @@
+# Aveniq DataViz
+
+> AI-Powered Business Intelligence & Enterprise Data Intelligence Platform
+
+Aveniq DataViz is a web-based data intelligence and visualization platform that allows users to ingest CSV, XLSX, XLS, and JSON datasets, profile data quality, run deterministic schema classification, perform rigorous statistical analysis, detect anomalies, uncover multi-variable correlations, and generate executive reports.
+
+## Core Capabilities
+- [Data Ingestion & Quality Profiling](https://amz8z8u9.insforge.site/features): Automated data quality scoring across completeness, consistency, validity, uniqueness, and integrity.
+- [Statistical Analysis & Outliers](https://amz8z8u9.insforge.site/features): Tukey's IQR, Z-scores, kurtosis, skewness, parametric & non-parametric distributions.
+- [Visualization Engine](https://amz8z8u9.insforge.site/workflow): Context-aware chart recommendations covering bar, scatter, radar, heatmap, treemap, and box plots.
+- [Executive Reporting](https://amz8z8u9.insforge.site/workflow): PDF executive briefing, multi-sheet Excel export, and high-resolution chart downloads.
+
+## Documentation & Links
+- [Platform Overview](https://amz8z8u9.insforge.site/)
+- [Features & Capabilities](https://amz8z8u9.insforge.site/features)
+- [Workflow Guide](https://amz8z8u9.insforge.site/workflow)
+- [About Aveniq](https://amz8z8u9.insforge.site/about)
+- [Trust Center & Security](https://amz8z8u9.insforge.site/trust)
+- [Privacy Policy](https://amz8z8u9.insforge.site/privacy)
+- [Terms of Service](https://amz8z8u9.insforge.site/terms)

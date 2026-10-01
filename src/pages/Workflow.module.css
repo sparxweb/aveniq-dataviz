@@ -1,0 +1,129 @@
+/* =====================================================
+   WORKFLOW PAGE
+   ===================================================== */
+
+.page {
+  min-height: 100vh;
+  padding: 5rem 2rem 6rem;
+  background: var(--bg-primary);
+}
+
+.container {
+  max-width: var(--container-sm);
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.pageTitle {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.04em;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+.pageSubtitle {
+  font-size: var(--text-lg);
+  color: var(--text-secondary);
+  line-height: 1.6;
+  max-width: 540px;
+  margin: 0 auto;
+}
+
+/* ── Timeline ── */
+
+.timeline {
+  position: relative;
+}
+
+.timelineTrack {
+  position: absolute;
+  left: 24px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, var(--accent-primary), var(--border-light));
+  border-radius: 2px;
+}
+
+.step {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 3rem;
+  position: relative;
+  z-index: 1;
+}
+
+.step:last-child {
+  margin-bottom: 0;
+}
+
+.stepNumber {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: var(--accent-primary);
+  color: var(--text-inverse);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-base);
+  font-weight: 700;
+  flex-shrink: 0;
+  box-shadow: 0 0 0 8px var(--bg-primary), 0 0 0 9px var(--border-light);
+  letter-spacing: -0.02em;
+}
+
+.stepCard {
+  background: var(--bg-panel);
+  padding: 1.75rem 2rem;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-light);
+  flex: 1;
+  box-shadow: var(--shadow-card);
+  transition: box-shadow var(--transition-normal), border-color var(--transition-normal);
+}
+
+.stepCard:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--border-medium);
+}
+
+.stepTitle {
+  font-size: var(--text-xl);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.625rem;
+  letter-spacing: -0.02em;
+}
+
+.stepDesc {
+  color: var(--text-secondary);
+  line-height: 1.65;
+  font-size: var(--text-base);
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .page {
+    padding: 4rem 1.25rem 4rem;
+  }
+
+  .header {
+    margin-bottom: 2.5rem;
+  }
+
+  .step {
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+  }
+
+  .stepCard {
+    padding: 1.25rem;
+  }
+}

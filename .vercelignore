@@ -1,0 +1,14 @@
+node_modules
+backend
+.git
+.insforge
+.agents
+__pycache__
+*.py
+venv
+.env
+.env.local
+lighthouse*.json
+dist
+*.bat
+*.log
